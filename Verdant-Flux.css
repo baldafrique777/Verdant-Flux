@@ -1,0 +1,901 @@
+html {
+  background-color: #203024;
+  color: #F2F5EC;
+}
+
+body {
+  background-color: #203024 !important;
+  background-image: none !important;
+  color: #F2F5EC;
+}
+
+#outer {
+  background-color: #203024 !important;
+  background-image: url("https://i.postimg.cc/wjmHpkrD/pexels-ing-554398100-37399450.jpg") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+  color: #F2F5EC;
+}
+
+#inner {
+  background-color: rgba(18, 30, 19, 0.48) !important;
+  color: #F2F5EC;
+}
+
+#main,
+#dashboard,
+#workskin {
+  background-color: transparent !important;
+  color: #F2F5EC;
+}
+
+#chapters,
+#chapters .userstuff {
+  background-color: transparent !important;
+}
+
+#header,
+#footer {
+  background: #344B36;
+  color: #F2F5EC;
+  border-color: #76945D;
+}
+
+#header a,
+#header .heading a,
+#header .primary a,
+#footer a {
+  color: #F2F5EC;
+}
+
+#header .heading {
+  padding-left: 20px !important;
+}
+
+#header .logo {
+  display: none !important;
+}
+
+#header .primary {
+  background: #9CBA78 !important;
+  box-shadow: inset 0 2px 3px #D0E3B5, inset 0 -5px 8px #344B36, 0 2px 4px #344B36 !important;
+  border-bottom: 1px solid #344B36 !important;
+}
+
+#header {
+  box-shadow: none !important;
+}
+
+#header .primary a {
+  text-shadow: none;
+}
+
+#header .primary > li > a,
+#header #greeting .user > li > a {
+  background: transparent !important;
+  color: #F2F5EC !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+#header .primary > li > a:hover,
+#header .primary > li > a:focus,
+#header .primary > li.dropdown:hover > a,
+#header .primary > li.dropdown:focus-within > a,
+#header #greeting .user > li > a:hover,
+#header #greeting .user > li > a:focus,
+#header #greeting .user > li.dropdown:hover > a,
+#header #greeting .user > li.dropdown:focus-within > a {
+  background: transparent !important;
+  color: #F2F5EC !important;
+  text-decoration: underline !important;
+  text-decoration-color: #D0E3B5 !important;
+  box-shadow: none !important;
+}
+
+#header .heading a,
+#header .heading a:link,
+#header .heading a:visited,
+#header .heading a:hover,
+#header .heading a:focus,
+#header .heading a:active {
+  background: transparent !important;
+  color: #F2F5EC !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+#header .menu,
+#header .dropdown .menu {
+  background: #293D2D !important;
+  border: 5px solid #293D2D !important;
+  padding: 0;
+  box-shadow: 0 2px 5px #76945D !important;
+}
+
+#header .menu li,
+#header .menu li a {
+  background: #344B36 !important;
+  color: #F2F5EC !important;
+  border-color: #76945D !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+#header .menu li a:hover,
+#header .menu li a:focus {
+  background: #344B36 !important;
+  color: #F2F5EC !important;
+}
+
+#dashboard,
+#dashboard.own,
+#dashboard ul,
+#dashboard .secondary {
+  border-color: #76945D !important;
+}
+
+#dashboard a,
+#dashboard span {
+  color: #F2F5EC;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.heading,
+.userstuff,
+#workskin,
+#workskin .notes,
+#workskin .summary,
+#workskin .preface {
+  color: #F2F5EC;
+}
+
+.splash h2,
+.splash h3,
+.splash .module h2,
+.splash .module h3,
+.splash .module .heading,
+.splash .module .heading a {
+  color: #F2F5EC !important;
+  border-color: #76945D !important;
+}
+
+a,
+a:link,
+a:visited,
+#main a,
+#main a:visited,
+#main .heading a,
+#main .heading a:visited,
+.blurb h4 a,
+.blurb h5 a,
+.blurb .heading a,
+#workskin a,
+a.tag {
+  color: #D0E3B5;
+  border-bottom-color: #76945D;
+}
+
+a:hover,
+a:focus,
+#main a:hover,
+#main a:focus,
+#main .heading a:hover {
+  color: #F2F5EC !important;
+  background-color: #344B36 !important;
+}
+
+fieldset,
+.wrapper,
+.listbox,
+.listbox .index,
+li.blurb,
+dl.meta,
+.splash .module {
+  background-color: transparent !important;
+  color: #F2F5EC;
+  border-color: #344B36;
+}
+
+#main li.blurb,
+#main .listbox,
+#main .listbox .index,
+#main dl.meta {
+  background-color: transparent !important;
+  border-color: #76945D;
+}
+
+#workskin,
+#workskin .userstuff,
+#workskin .preface,
+#workskin .summary,
+#workskin .notes {
+  background-color: transparent !important;
+  color: #F2F5EC;
+}
+
+hr,
+.preface,
+.preface .heading,
+#main .heading,
+.userstuff blockquote {
+  border-color: #76945D;
+}
+
+input,
+textarea,
+select {
+  background: #293D2D !important;
+  color: #F2F5EC !important;
+  border-color: #76945D !important;
+}
+
+input[type="text"],
+input[type="search"],
+input[type="password"],
+input[type="email"],
+textarea {
+  background: #293D2D !important;
+  color: #F2F5EC !important;
+  border-color: #76945D !important;
+  box-shadow: inset 0 1px 2px #344B36 !important;
+}
+
+input[type="text"]:focus,
+input[type="search"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus,
+input[type="url"]:focus,
+input[type="number"]:focus,
+textarea:focus,
+select:focus {
+  background: #293D2D !important;
+  border-color: #9CBA78 !important;
+  outline: 1px solid #9CBA78 !important;
+  box-shadow: 0 0 0 3px #344B36 !important;
+  color: #F2F5EC !important;
+}
+
+#header #search input[type="text"],
+#header #search input[type="search"] {
+  background: #293D2D !important;
+  border-color: #76945D !important;
+  color: #F2F5EC !important;
+  box-shadow: inset 0 1px 3px #344B36 !important;
+}
+
+#header #search input[type="text"]:focus,
+#header #search input[type="search"]:focus {
+  background: #293D2D !important;
+  border-color: #344B36 !important;
+  outline: 1px solid #344B36 !important;
+  box-shadow: 0 0 0 2px #9CBA78 !important;
+}
+
+#main button,
+#main input[type="submit"],
+#main input[type="button"],
+#main input[type="reset"],
+#main .actions a,
+#main .actions a:link,
+#main .actions a:visited,
+#main .actions input[type="submit"],
+#main .actions input[type="button"],
+#main .actions button,
+#main a.action,
+#main .pagination a,
+#dashboard button,
+#dashboard input[type="submit"],
+#header #search .button,
+#header #search button,
+#header #search input[type="submit"] {
+  background: #56734B !important;
+  color: #F2F5EC !important;
+  border-color: #76945D !important;
+  box-shadow: inset 0 1px 0 #293D2D, 0 1px 2px #344B36 !important;
+  text-shadow: none !important;
+}
+
+#main button:hover,
+#main button:focus,
+#main input[type="submit"]:hover,
+#main input[type="submit"]:focus,
+#main input[type="button"]:hover,
+#main input[type="button"]:focus,
+#main input[type="reset"]:hover,
+#main input[type="reset"]:focus,
+#main .actions a:hover,
+#main .actions a:focus,
+#main .actions button:hover,
+#main .actions button:focus,
+#main a.action:hover,
+#main a.action:focus,
+#main .pagination a:hover,
+#main .pagination a:focus,
+#dashboard button:hover,
+#dashboard button:focus,
+#dashboard input[type="submit"]:hover,
+#dashboard input[type="submit"]:focus,
+#header #search .button:hover,
+#header #search .button:focus,
+#header #search button:hover,
+#header #search button:focus,
+#header #search input[type="submit"]:hover,
+#header #search input[type="submit"]:focus {
+  background: #C9D78A !important;
+  color: #203024 !important;
+  border-color: #56734B !important;
+  box-shadow: inset 0 1px 0 #D0E3B5, 0 1px 2px #344B36 !important;
+  text-shadow: none !important;
+}
+
+#main button:active,
+#main input[type="submit"]:active,
+#main input[type="button"]:active,
+#main input[type="reset"]:active,
+#main .actions a:active,
+#main .actions button:active,
+#main a.action:active,
+#dashboard button:active,
+#dashboard input[type="submit"]:active,
+#header #search .button:active,
+#header #search button:active,
+#header #search input[type="submit"]:active {
+  background: #9CBA78 !important;
+  color: #203024 !important;
+  border-color: #344B36 !important;
+  box-shadow: inset 0 2px 3px #344B36 !important;
+}
+
+#main .actions .current,
+#main .actions a.current,
+#main .actions a.current:link,
+#main .actions a.current:visited,
+#main .actions a.current:hover,
+#main .actions a.current:focus,
+#main .navigation .current,
+#main .navigation a.current,
+#main .pagination .current,
+#main .pagination span.current,
+#main .pagination a.current {
+  background: #C9D78A !important;
+  color: #203024 !important;
+  border-color: #76945D !important;
+  box-shadow: inset 0 2px 4px #76945D !important;
+  text-shadow: none !important;
+}
+
+#dashboard .navigation a,
+#dashboard .navigation a:link,
+#dashboard .navigation a:visited,
+#dashboard .actions a,
+#dashboard .actions a:link,
+#dashboard .actions a:visited {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  color: #F2F5EC !important;
+}
+
+#dashboard .navigation a:hover,
+#dashboard .navigation a:focus,
+#dashboard .actions a:hover,
+#dashboard .actions a:focus {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  text-decoration: underline !important;
+  color: #F2F5EC !important;
+}
+
+#dashboard .current,
+#dashboard a.current,
+#dashboard .navigation .current,
+#dashboard .navigation a.current,
+#dashboard .actions .current,
+#dashboard .actions a.current,
+#dashboard .navigation a.current:hover,
+#dashboard .navigation a.current:focus,
+#dashboard .actions a.current:hover,
+#dashboard .actions a.current:focus {
+  background: #48673A !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  color: #F2F5EC !important;
+}
+
+.warnings a.tag,
+dd.warning a.tag {
+  background-color: #C9D78A !important;
+  color: #203024 !important;
+}
+
+.relationships a.tag,
+dd.relationship a.tag {
+  background-color: #48673A !important;
+  color: #D8EBC1 !important;
+}
+
+.characters a.tag,
+dd.character a.tag {
+  background-color: #354D46 !important;
+  color: #C4DDD3 !important;
+}
+
+.freeforms a.tag,
+dd.freeform a.tag {
+  background-color: transparent !important;
+  color: #D3E1C8 !important;
+}
+
+#main a.tag:hover,
+#main a.tag:focus,
+#main .tags a.tag:hover,
+#main .tags a.tag:focus,
+#main .fandoms a.tag:hover,
+#main .fandoms a.tag:focus {
+  background-color: #56734B !important;
+  color: #FFFFFF !important;
+  border-bottom-color: #56734B !important;
+}
+
+#main .blurb h4.heading a:first-child:link {
+  color: #D0E3B5 !important;
+}
+
+#main .blurb h4.heading a:first-child:visited {
+  color: #B8CBB0 !important;
+}
+
+#main .blurb h4.heading a:first-child:hover,
+#main .blurb h4.heading a:first-child:focus {
+  background-color: #344B36 !important;
+  color: #F2F5EC !important;
+}
+
+#footer,
+#footer h3,
+#footer h4,
+#footer .heading {
+  color: #F2F5EC !important;
+}
+
+#footer a,
+#footer a:link,
+#footer a:visited,
+#footer .actions a,
+#footer .actions a:link,
+#footer .actions a:visited {
+  background: transparent !important;
+  color: #F2F5EC !important;
+  border-color: #76945D !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+#footer a:hover,
+#footer a:focus,
+#footer .actions a:hover,
+#footer .actions a:focus {
+  background: #344B36 !important;
+  color: #F2F5EC !important;
+  box-shadow: none !important;
+}
+
+fieldset legend {
+  background: #293D2D !important;
+  color: #F2F5EC !important;
+  border-color: #344B36 !important;
+  box-shadow: 0 2px 3px #48673A !important;
+}
+
+.required,
+.required label,
+label.required,
+legend.required,
+span.required,
+strong.required,
+#main .required {
+  color: #E3EDAB !important;
+  font-weight: normal !important;
+}
+
+.notice,
+.flash.notice,
+#main .notice,
+#main .flash.notice {
+  background: #344B36 !important;
+  color: #F2F5EC !important;
+  border-color: #76945D !important;
+  box-shadow: inset 0 1px 3px #203024 !important;
+  text-shadow: none !important;
+}
+
+.error,
+.alert.flash,
+.flash.error,
+#main .error,
+#main .alert.flash,
+#main .flash.error,
+#main .comment_error,
+#main .comment-error,
+#main .field_with_errors .error,
+#main .LV_invalid {
+  background: #414B2C !important;
+  color: #E3EDAB !important;
+  border-color: #A6B76A !important;
+  box-shadow: 0 1px 3px #344B36 !important;
+  text-shadow: none !important;
+  font-weight: normal !important;
+}
+
+.error a,
+.alert.flash a,
+.flash.error a,
+#main .error a {
+  color: #E3EDAB !important;
+  font-weight: normal !important;
+}
+
+.error strong,
+.error b,
+.alert.flash strong,
+.alert.flash b,
+.flash.error strong,
+.flash.error b,
+.required strong,
+.required b,
+#main .LV_invalid,
+#main .LV_invalid strong,
+#main .LV_invalid b,
+#main .comment_error strong,
+#main .comment-error strong {
+  font-weight: normal !important;
+}
+
+.error::before,
+.alert.flash::before,
+.flash.error::before,
+#main .comment_error::before,
+#main .comment-error::before,
+#main .LV_invalid::before {
+  border-bottom-color: #E3EDAB !important;
+}
+
+.error::after,
+.alert.flash::after,
+.flash.error::after,
+#main .comment_error::after,
+#main .comment-error::after,
+#main .LV_invalid::after {
+  border-bottom-color: #414B2C !important;
+}
+
+#kudos_message,
+#kudos_message.notice,
+#kudos_message.error,
+#kudos_message.kudos_error,
+#main #kudos_message,
+#main #kudos_message.notice,
+#main #kudos_message.error,
+#main #kudos_message.kudos_error,
+#main .kudos_error {
+  background: #344B36 !important;
+  color: #F2F5EC !important;
+  border-color: #76945D !important;
+  box-shadow: 0 1px 3px #48673A !important;
+  text-shadow: none !important;
+  font-weight: normal !important;
+}
+
+#kudos_message strong,
+#kudos_message b {
+  font-weight: normal !important;
+}
+
+#kudos,
+p.kudos {
+  color: #F2F5EC;
+}
+
+#comments .comment,
+#comments li.comment,
+#comments .comment.even,
+#comments .comment.odd,
+#comments .comment .userstuff,
+#comments .comment .commentary,
+#comments .comment .content,
+#comments .comment blockquote,
+.comment,
+.comment.even,
+.comment.odd {
+  background-color: #293D2D !important;
+  color: #F2F5EC !important;
+  border-color: #344B36 !important;
+}
+
+#comments .comment h4.byline,
+#comments .comment .byline,
+#comments .comment .heading,
+.comment h4.byline,
+.comment .byline {
+  background-color: #344B36 !important;
+  background-image: none !important;
+  color: #F2F5EC !important;
+  border-color: #344B36 !important;
+  box-shadow: none !important;
+}
+
+#comments .comment .icon,
+.comment .icon {
+  background-color: #293D2D !important;
+  border-color: #344B36 !important;
+}
+
+#comments .comment .icon img,
+.comment .icon img {
+  border-color: #344B36 !important;
+}
+
+#comments .comment .datetime,
+#comments .comment .edited,
+.comment .datetime,
+.comment .edited {
+  color: #F2F5EC !important;
+}
+
+.bookmark .status .count,
+.bookmark .status .count a {
+  background-color: #293D2D;
+  color: #D0E3B5;
+  border-color: #344B36;
+}
+
+.bookmark .status .count .icon,
+.bookmark .status .icon,
+.bookmark .status .public,
+.bookmark .status .private,
+.bookmark .status .rec,
+.bookmark .status span[class="public"],
+.bookmark .status span[class="private"],
+.bookmark .status span[class="rec"] {
+  filter: grayscale(100%) sepia(20%) hue-rotate(45deg) saturate(180%) brightness(1.15);
+}
+
+#main .filters .expander,
+#main .filters .expander:link,
+#main .filters .expander:visited,
+#main .filters .expander:hover,
+#main .filters .expander:focus,
+#main .filters .expander:active,
+#main .filters .expander button,
+#main .filters .expander button:hover,
+#main .filters .expander button:focus,
+#main .filters .expander button:active,
+#main .filters dt button,
+#main .filters dt button:hover,
+#main .filters dt button:focus,
+#main .filters dt button:active,
+#main .filters dt a,
+#main .filters dt a:hover,
+#main .filters dt a:focus,
+#main .filters .expanded,
+#main .filters .collapsed {
+  background: transparent !important;
+  color: #F2F5EC !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+#main .filters .expander:hover,
+#main .filters .expander:focus,
+#main .filters .expander button:hover,
+#main .filters .expander button:focus,
+#main .filters dt button:hover,
+#main .filters dt button:focus,
+#main .filters dt a:hover,
+#main .filters dt a:focus {
+  text-decoration: underline !important;
+  color: #F2F5EC !important;
+}
+
+::selection {
+  background-color: #9CBA78;
+  color: #203024;
+}
+
+#comment_form,
+#comment_form fieldset,
+#add_comment,
+#add_comment fieldset {
+  background-color: #344B36 !important;
+  border-color: #76945D !important;
+  box-shadow: inset 0 1px 3px #48673A !important;
+}
+
+#comment_form textarea,
+#add_comment textarea,
+textarea#comment_content {
+  background-color: #293D2D !important;
+  border-color: #76945D !important;
+  box-shadow: inset 0 1px 2px #48673A !important;
+}
+
+#footer .module a,
+#footer .module a:link,
+#footer .module a:visited {
+  color: #F2F5EC !important;
+  background-color: transparent !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+}
+
+#footer .module a:hover,
+#footer .module a:focus {
+  color: #D0E3B5 !important;
+  background-color: transparent !important;
+  text-decoration: underline !important;
+}
+
+#footer form.button_to button {
+  color: #F2F5EC !important;
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+#footer form.button_to button:hover,
+#footer form.button_to button:focus {
+  color: #D0E3B5 !important;
+  background: transparent !important;
+  text-decoration: underline !important;
+}
+
+#header #search .tip,
+#header #search .tip:hover,
+#header #search .tip:focus {
+  background: #344B36 !important;
+  color: #F2F5EC !important;
+  border-color: #293D2D !important;
+  box-shadow: 0 2px 5px #76945D !important;
+  text-shadow: none !important;
+}
+
+p.kudos {
+  background-image: none !important;
+  filter: none !important;
+  padding-left: 2em !important;
+  padding-right: 2em !important;
+  text-align: left !important;
+}
+
+#header #greeting {
+  margin-top: 10px !important;
+}
+
+#main input[type="text"],
+#main input[type="search"],
+#main input[type="password"],
+#main input[type="email"],
+#main input[type="url"],
+#main input[type="number"],
+#main textarea,
+#main select {
+  background-color: #293D2D !important;
+  border-color: #48673A !important;
+  box-shadow: inset 0 1px 2px #344B36 !important;
+}
+
+#main input[type="text"]:focus,
+#main input[type="search"]:focus,
+#main input[type="password"]:focus,
+#main input[type="email"]:focus,
+#main input[type="url"]:focus,
+#main input[type="number"]:focus,
+#main textarea:focus,
+#main select:focus {
+  background-color: #293D2D !important;
+  border-color: #9CBA78 !important;
+  outline: 1px solid #9CBA78 !important;
+  box-shadow: 0 0 0 3px #344B36 !important;
+}
+
+#main .media .listbox {
+  border: 1px solid transparent !important;
+}
+
+#main .media .listbox,
+#main .media .listbox .index {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+#main .media .listbox .heading {
+  border-bottom: 1px solid #76945D !important;
+  box-shadow: none !important;
+}
+
+#main fieldset {
+  border: 1px solid #76945D !important;
+  box-shadow: none !important;
+}
+
+#main fieldset legend {
+  background: #344B36 !important;
+  border: 1px solid #76945D !important;
+  color: #F2F5EC !important;
+  box-shadow: none !important;
+}
+
+#main fieldset dl,
+#main fieldset dt,
+#main fieldset dd {
+  border-color: #76945D !important;
+}
+
+#main fieldset dt {
+  box-shadow: none !important;
+}
+
+#main form .notice {
+  background: #344B36 !important;
+  color: #F2F5EC !important;
+  border-color: #76945D !important;
+  box-shadow: none !important;
+}
+
+#main textarea {
+  scrollbar-color: #76945D #293D2D;
+}
+
+#main textarea::-webkit-scrollbar-track {
+  background: #293D2D;
+}
+
+#main textarea::-webkit-scrollbar-thumb {
+  background: #76945D;
+  border-radius: 6px;
+}
+
+#main textarea::-webkit-scrollbar-thumb:hover {
+  background: #56734B;
+}
+
+#main .reading .user h4.viewed {
+  background: #344B36 !important;
+  color: #F2F5EC !important;
+  border-color: #76945D !important;
+  box-shadow: none !important;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: #9CBA78 !important;
+}
+
+input[type="checkbox"]:hover,
+input[type="radio"]:hover {
+  accent-color: #56734B !important;
+}
+
+#header .primary > li > a,
+#header .primary > li > a:hover,
+#header .primary > li > a:focus,
+#header .primary > li.dropdown:hover > a,
+#header .primary > li.dropdown:focus-within > a {
+  color: #203024 !important;
+}
