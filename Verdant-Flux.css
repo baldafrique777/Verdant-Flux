@@ -911,3 +911,9 @@ input[type="radio"]:hover {
 #header .primary > li.dropdown:focus-within > a {
   color: #203024 !important;
 }
+
+.splash .favorite li::before,
+.splash .favorite li a::before,
+.splash .module li a::before {
+  color: #9CBA78 !important;
+}
